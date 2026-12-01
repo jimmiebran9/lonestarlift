@@ -2,6 +2,8 @@
 
 Dallas, TX local marketing website — one-time setup fee + monthly recurring plans.
 
+**Official domain:** [lonestarliftmarketing.com](https://lonestarliftmarketing.com)
+
 A single self-contained `index.html` with inline CSS and JavaScript. No build step, no dependencies, no framework.
 
 ## Deploy
@@ -9,9 +11,9 @@ A single self-contained `index.html` with inline CSS and JavaScript. No build st
 **Cloudflare Pages (recommended, free)**
 
 1. dash.cloudflare.com → Workers & Pages → Create application → Pages → Upload assets
-2. Project name: `lonestarlift`
+2. Project name: `lonestarlift-marketing`
 3. Drag this folder in, then Deploy site
-4. Custom domains → Set up a custom domain → enter your domain
+4. Custom domains → Set up a custom domain → enter `lonestarliftmarketing.com`
 
 **Alternative:** Netlify Drop (app.netlify.com/drop) — drag the folder, get a URL instantly.
 
