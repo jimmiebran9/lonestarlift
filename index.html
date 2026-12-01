@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lone Star Lift — Dallas Local Marketing That Ranks, Reviews &amp; Rings</title>
+<meta name="description" content="Lone Star Lift is a Dallas, TX local marketing studio. One simple setup fee, then a flat monthly plan that keeps your Google profile, website, reviews and ads climbing. No contracts.">
+<meta property="og:title" content="Lone Star Lift — Dallas Local Marketing">
+<meta property="og:description" content="Get found on Google in Dallas. One setup fee, one flat monthly plan, no long contracts.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#10161f;
+    --ink-2:#1b2431;
+    --cream:#fbf7f0;
+    --paper:#ffffff;
+    --rust:#c2410c;
+    --rust-soft:#fdece2;
+    --gold:#e0a526;
+    --line:#e6ddd0;
+    --muted:#5d6673;
+    --radius:18px;
+    --shadow:0 18px 50px -24px rgba(16,22,31,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.logo,.price-num{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+    padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;
+    border:1.5px solid transparent;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    font-size:16px;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:var(--rust);color:#fff;box-shadow:0 10px 24px -12px rgba(194,65,12,.9)}
+  .btn-primary:hover{background:#a8360a}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .eyebrow{
+    display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--rust);margin:0 0 14px;
+  }
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(251,247,240,.88);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:18px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;white-space:nowrap}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--gold);
+    display:grid;place-items:center;font-size:17px;font-weight:800;flex:none;
+  }
+  .nav-links{display:flex;gap:26px;font-size:15px;font-weight:500;color:var(--ink-2)}
+  .nav-links a{text-decoration:none;opacity:.85}
+  .nav-links a:hover{opacity:1;color:var(--rust)}
+  .nav .btn{padding:11px 20px;font-size:15px}
+  @media(max-width:860px){.nav-links{display:none}}
+  /* ---------- hero ---------- */
+  .hero{padding:66px 0 40px;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:800;margin:0 0 20px}
+  .hero h1 em{font-style:normal;color:var(--rust);position:relative;white-space:nowrap}
+  .hero h1 em::after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+    background:var(--gold);opacity:.4;border-radius:4px;z-index:-1;
+  }
+  .hero p.lead{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 28px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+  .hero-note{font-size:14.5px;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap}
+  .hero-note span::before{content:"✓";color:var(--rust);font-weight:700;margin-right:6px}
+  .hero-card{
+    background:var(--ink);color:#fff;border-radius:26px;padding:30px 28px;box-shadow:var(--shadow);
+    position:relative;overflow:hidden;
+  }
+  .hero-card::after{
+    content:"";position:absolute;width:220px;height:220px;border-radius:50%;
+    background:radial-gradient(circle,rgba(224,165,38,.35),transparent 70%);
+    top:-80px;right:-60px;
+  }
+  .hero-card h3{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 18px;font-weight:600}
+  .rank{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+  .rank:last-of-type{border-bottom:0}
+  .rank b{width:26px;height:26px;border-radius:8px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:13px;flex:none}
+  .rank.you{color:var(--gold);font-weight:600}
+  .rank.you b{background:var(--gold);color:var(--ink)}
+  .rank small{margin-left:auto;opacity:.55;font-size:12.5px}
+  .hero-card .foot{margin-top:16px;font-size:12.5px;opacity:.5}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero{padding:44px 0 20px}}
+  /* ---------- trust strip ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+  .strip .wrap{display:flex;gap:34px;flex-wrap:wrap;justify-content:space-between;padding:18px 22px;font-size:14px;color:var(--muted)}
+  .strip b{color:var(--ink);font-weight:600}
+  /* ---------- sections ---------- */
+  section{padding:78px 0}
+  .sec-head{max-width:64ch;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:0 0 14px}
+  .sec-head p{color:var(--muted);margin:0;font-size:17.5px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;transition:transform .16s ease, box-shadow .16s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .card .ico{
+    width:42px;height:42px;border-radius:12px;background:var(--rust-soft);color:var(--rust);
+    display:grid;place-items:center;font-size:20px;margin-bottom:16px;
+  }
+  .card h3{font-size:19px;margin:0 0 8px;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:15.5px}
+  @media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.cards{grid-template-columns:1fr}section{padding:56px 0}}
+  /* ---------- pricing ---------- */
+  #pricing{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .pricing-note{
+    background:var(--rust-soft);border:1px solid #f6d6c4;color:#8a3410;border-radius:14px;
+    padding:14px 18px;font-size:15px;margin:0 0 34px;max-width:78ch;
+  }
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+  .plan{
+    background:var(--cream);border:1.5px solid var(--line);border-radius:22px;padding:28px 26px 30px;
+    display:flex;flex-direction:column;height:100%;
+  }
+  .plan.featured{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:var(--shadow);position:relative}
+  .plan.featured .plan-sub,.plan.featured li{color:rgba(255,255,255,.72)}
+  .plan.featured .setup{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#fff}
+  .badge{
+    position:absolute;top:-13px;left:26px;background:var(--gold);color:var(--ink);
+    font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:6px 12px;border-radius:999px;
+  }
+  .plan h3{font-size:22px;margin:0 0 6px;font-weight:800}
+  .plan-sub{color:var(--muted);font-size:14.5px;margin:0 0 20px}
+  .price{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}
+  .price-num{font-size:44px;font-weight:800}
+  .price-per{font-size:15px;opacity:.7}
+  .setup{
+    display:inline-block;background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:7px 12px;font-size:13.5px;font-weight:600;margin:10px 0 20px;color:var(--ink-2);
+  }
+  .plan ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px;font-size:15px;color:var(--ink-2)}
+  .plan li{display:flex;gap:9px}
+  .plan li::before{content:"✓";color:var(--rust);font-weight:800;flex:none}
+  .plan.featured li::before{color:var(--gold)}
+  .plan .btn{margin-top:auto;width:100%}
+  .plan.featured .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+  .plan.featured .btn-ghost:hover{background:#fff;color:var(--ink)}
+  @media(max-width:980px){.plans{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+  /* ---------- process ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+  .step .num{
+    font-family:"Bricolage Grotesque";font-size:13px;font-weight:800;color:var(--rust);
+    letter-spacing:.12em;margin-bottom:12px;
+  }
+  .step h3{font-size:17.5px;margin:0 0 8px}
+  .step p{margin:0;color:var(--muted);font-size:15px}
+  @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.steps{grid-template-columns:1fr}}
+  /* ---------- quote ---------- */
+  .quote{
+    background:var(--ink);color:#fff;border-radius:26px;padding:52px 44px;text-align:center;
+  }
+  .quote blockquote{margin:0 auto;max-width:44ch;font-family:"Bricolage Grotesque";font-size:clamp(21px,2.6vw,29px);font-weight:600;line-height:1.35}
+  .quote cite{display:block;margin-top:20px;font-style:normal;font-size:14.5px;color:rgba(255,255,255,.6)}
+  /* ---------- contact ---------- */
+  #contact{padding-bottom:90px}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+  .contact-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px;font-size:15.5px}
+  .contact-list li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
+  .contact-list b{color:var(--ink);display:block;font-weight:600}
+  form{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+  .field{margin-bottom:16px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px;color:var(--ink-2)}
+  input,select,textarea{
+    width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;
+    font:inherit;font-size:15.5px;background:#fff;color:var(--ink);
+  }
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--rust);outline-offset:1px;border-color:var(--rust)}
+  textarea{min-height:104px;resize:vertical}
+  .form-foot{font-size:13px;color:var(--muted);margin:14px 0 0}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}.quote{padding:36px 24px}}
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);background:var(--paper);padding:34px 0;font-size:14px;color:var(--muted)}
+  .foot-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .foot-grid a{text-decoration:none}
+  .foot-grid a:hover{color:var(--rust)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="logo-mark">★</span>Lone Star Lift</a>
+    <nav class="nav-links">
+      <a href="#services">What we do</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#process">How it works</a>
+      <a href="#contact">Free audit</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">Get my free audit</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dallas, TX · Local marketing</span>
+        <h1>Get found in Dallas.<br>Then <em>stay</em> found.</h1>
+        <p class="lead">Lone Star Lift puts your business on the map for the searches that actually pay — "plumber near me," "best tacos in Oak Cliff," "same-day AC repair." One setup fee to get you launch-ready, then a flat monthly plan that keeps everything climbing.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">Get my free 20-minute audit</a>
+          <a class="btn btn-ghost" href="#pricing">See the pricing</a>
+        </div>
+        <div class="hero-note">
+          <span>No long contracts</span>
+          <span>One setup fee, one monthly rate</span>
+          <span>DFW-based humans</span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Example local search ranking">
+        <h3>Sample: "AC repair Dallas"</h3>
+        <div class="rank"><b>1</b> Big DFW franchise <small>—</small></div>
+        <div class="rank"><b>2</b> Directory site <small>—</small></div>
+        <div class="rank you"><b>3</b> Your business <small>month 4</small></div>
+        <div class="rank"><b>4</b> Competitor <small>—</small></div>
+        <div class="rank"><b>5</b> Competitor <small>—</small></div>
+        <p class="foot">Illustration of a typical local-pack climb. Results vary by market and competition.</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span><b>Local SEO</b> that starts with your Google Business Profile</span>
+      <span><b>Review engine</b> that asks happy customers for you</span>
+      <span><b>Monthly report</b> in plain English, not jargon</span>
+      <span><b>Cancel anytime</b> after month one</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What you get</span>
+        <h2>Everything a Dallas business needs to be the obvious choice.</h2>
+        <p>No 40-page strategy decks. Six things, done well, every month.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">📍</div>
+          <h3>Google Business Profile</h3>
+          <p>Categories, services, photos, hours and posts tuned for Dallas neighborhoods and the searches people actually type.</p>
+        </article>
+        <article class="card">
+          <div class="ico">⭐</div>
+          <h3>Review engine</h3>
+          <p>Automated review requests by text and email, plus replies drafted for you so you never leave a good review hanging.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🖥️</div>
+          <h3>Fast local website</h3>
+          <p>A clean, mobile-first site with the service pages and city pages that local search rewards.</p>
+        </article>
+        <article class="card">
+          <div class="ico">🔍</div>
+          <h3>Local SEO</h3>
+          <p>Citations, schema, on-page fixes and monthly content that targets "near me" searches in your service area.</p>
+        </article>
+        <article class="card">
+          <div class="ico">📈</div>
+          <h3>Ads that don't waste money</h3>
+          <p>Google and Meta campaigns built around calls, forms and booked jobs — with weekly negative keyword cleanup.</p>
+        </article>
+        <article class="card">
+          <div class="ico">📊</div>
+          <h3>Plain-English reporting</h3>
+          <p>Calls, clicks, form fills and where you rank. One page, once a month, plus a 15-minute call if you want it.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Pricing</span>
+        <h2>One setup fee. One monthly rate. That's it.</h2>
+        <p>You pay once to build it, then a flat monthly fee to keep it growing. No percentage-of-spend games, no surprise invoices.</p>
+      </div>
+      <p class="pricing-note"><strong>How billing works:</strong> the setup fee is billed once at kickoff and covers the build — <strong>your first month of service is included in it</strong>, so nothing monthly is due until 30 days after launch. After that the monthly fee renews every month — cancel any time with 14 days' notice.</p>
+      <p class="pricing-note" style="background:var(--ink);border-color:var(--ink);color:#fff"><strong style="color:var(--gold)">Our promise:</strong> if you're not in the top 3 of the Google local pack for your main service within 90 days, month four is on us.</p>
+
+      <div class="plans">
+        <article class="plan">
+          <h3>Foundation</h3>
+          <p class="plan-sub">For new or small shops that need the basics done right.</p>
+          <div class="price"><span class="price-num">$597</span><span class="price-per">/mo</span></div>
+          <div class="setup">+ $497 one-time setup · first month included</div>
+          <ul>
+            <li>Google Business Profile optimization</li>
+            <li>5-page local website</li>
+            <li>Core citations &amp; listings cleanup</li>
+            <li>Automated review requests</li>
+            <li>Monthly one-page report</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Start with Foundation</a>
+        </article>
+
+        <article class="plan featured">
+          <span class="badge">Most popular</span>
+          <h3>Lone Star</h3>
+          <p class="plan-sub">For established local businesses ready to take the top spot.</p>
+          <div class="price"><span class="price-num">$1,197</span><span class="price-per">/mo</span></div>
+          <div class="setup">+ $997 one-time setup · first month included</div>
+          <ul>
+            <li>Everything in Foundation</li>
+            <li>10-page site with city &amp; service pages</li>
+            <li>Monthly local SEO content (2 pieces)</li>
+            <li>Review replies managed for you</li>
+            <li>Google Ads management (up to $2k spend)</li>
+            <li>Monthly 15-minute strategy call</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Get the Lone Star plan</a>
+        </article>
+
+        <article class="plan">
+          <h3>Skyline</h3>
+          <p class="plan-sub">For multi-location or competitive DFW markets.</p>
+          <div class="price"><span class="price-num">$2,497</span><span class="price-per">/mo</span></div>
+          <div class="setup">+ $1,997 one-time setup · first month included</div>
+          <ul>
+            <li>Everything in Lone Star</li>
+            <li>Multi-location profiles &amp; landing pages</li>
+            <li>4 content pieces per month</li>
+            <li>Google + Meta ads management</li>
+            <li>Call tracking &amp; lead scoring</li>
+            <li>Bi-weekly strategy call</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Talk about Skyline</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Live in about two weeks.</h2>
+        <p>You get a working setup fast, then we keep tuning it every month.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">STEP 01</div><h3>Free audit</h3><p>20 minutes on the phone. We show you exactly where you're losing local searches today.</p></div>
+        <div class="step"><div class="num">STEP 02</div><h3>Kickoff &amp; setup fee</h3><p>Pick a plan, pay the one-time setup. That covers the build and your first month — we collect access and get to work.</p></div>
+        <div class="step"><div class="num">STEP 03</div><h3>Launch in ~14 days</h3><p>Profile optimized, site live, reviews flowing, tracking on. Nothing monthly is due until 30 days after launch.</p></div>
+        <div class="step"><div class="num">STEP 04</div><h3>Climb every month</h3><p>Content, reviews, ads and reporting on a steady rhythm. Cancel any time with 14 days' notice.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="quote">
+        <blockquote>"We were invisible on Google. Four months in, we're in the top three for our main service and the phone rings on Saturdays now."</blockquote>
+        <cite>Placeholder testimonial — replace with a real client quote before launch</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">Free audit</span>
+        <h2 style="font-size:clamp(28px,3.6vw,42px);margin:0 0 14px;font-family:'Bricolage Grotesque';letter-spacing:-.02em">Let's see where you stand in Dallas.</h2>
+        <p style="color:var(--muted);margin:0">Tell us a little about the business and we'll send back a short audit: where you rank now, what's costing you calls, and which plan fits. No pressure, no sales script.</p>
+        <ul class="contact-list">
+          <li>📞<div><b><a href="tel:+12147807217" style="text-decoration:none">(214) 780-7217</a></b>Mon–Fri, 8am–6pm CT</div></li>
+          <li>✉️<div><b><a href="mailto:jimmiebran9@gmail.com" style="text-decoration:none">jimmiebran9@gmail.com</a></b>Replies within one business day</div></li>
+          <li>📍<div><b>Dallas, TX</b>Serving DFW and surrounding suburbs</div></li>
+        </ul>
+      </div>
+
+      <form id="auditForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Jordan Reyes" required>
+          </div>
+          <div class="field">
+            <label for="biz">Business name</label>
+            <input id="biz" name="biz" type="text" placeholder="Reyes Heating &amp; Air" required>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@business.com" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="(214) 780-7217">
+          </div>
+        </div>
+        <div class="field">
+          <label for="plan">Plan you're curious about</label>
+          <select id="plan" name="plan">
+            <option>Not sure yet — help me pick</option>
+            <option>Foundation — $597/mo + $497 setup</option>
+            <option>Lone Star — $1,197/mo + $997 setup</option>
+            <option>Skyline — $2,497/mo + $1,997 setup</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">What do you want more of?</label>
+          <textarea id="msg" name="msg" placeholder="More calls for AC repair in Plano…"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%">Request my free audit</button>
+        <p class="form-foot" id="formNote">By submitting you agree to be contacted about your audit. We never sell your info.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <span>© <span id="yr">2026</span> Lone Star Lift · Dallas, TX</span>
+    <span><a href="#pricing">Pricing</a> · <a href="#services">Services</a> · <a href="#contact">Contact</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Form: demo mode — no backend wired up yet.
+  document.getElementById('auditForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var name = f.name.value.trim(), biz = f.biz.value.trim(), email = f.email.value.trim();
+    var note = document.getElementById('formNote');
+    if (!name || !biz || !email || email.indexOf('@') < 1) {
+      note.textContent = 'Please add your name, business name and a valid email.';
+      note.style.color = '#c2410c';
+      return;
+    }
+    note.style.color = '';
+    note.textContent = 'Thanks, ' + name + '! Demo mode: this form is not connected yet. Send it to jimmiebran9@gmail.com and we will reply within one business day.';
+  });
+</script>
+</body>
+</html>
